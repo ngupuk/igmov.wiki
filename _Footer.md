@@ -1,5 +1,5 @@
 Jangan Lupa Dukung _Ngupuk_.
-Dukukungan dapat dikirim melalui **GoPay**, **OVO**, **Dana** dan **Link aja**.
+Dukungan dapat dikirim melalui **GoPay**, **OVO**, **Dana** dan **Link aja**.
 
 Caranya klik Tombol dibawah ini.
 
