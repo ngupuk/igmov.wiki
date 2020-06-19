@@ -1,5 +1,3 @@
-# IGMOV
-
 **IGMOV** merupakan pustaka python untuk membuat video.
 Pustaka ini dikembangkan oleh **Ngupuk** untuk membantu dalam membuat video.
 Video yang dibuat biasanya dipublikasi pada **Instagram** atau **Youtube**.
