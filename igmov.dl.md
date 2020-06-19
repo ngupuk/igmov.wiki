@@ -5,12 +5,12 @@ File-file itu adalah file yang diperlukan diperlukan untuk membuat video.
 
 Fungsi untuk mengunduh file.
 
-### Parameter
+**Parameter**:
 
 - **url** - _string_, Url file.
 - **path** - _string_, Lokasi file yang akan disimpan.
 
-### Return
+**Return**:
 
 - **Status** - _boolean_, Status unduh.
 
@@ -18,11 +18,11 @@ Fungsi untuk mengunduh file.
 
 Fungsi untuk mengunduh Logo Ngupuk.
 
-### Parameter
+**Parameter**:
 
 - **path** - _string_, Lokasi logo ngupuk disimpan.
 
-### Return
+**Return**:
 
 - **Status** - _boolean_, Status unduh.
 
@@ -30,12 +30,12 @@ Fungsi untuk mengunduh Logo Ngupuk.
 
 Fungsi untuk mengunduh gambar random bedasar pada _keyword_.
 
-### Parameter
+**Parameter**:
 
 - **keyword** - _string_, Kata kunci gambar, misalkan: _nature_, _social_, dll.
 - **path** - _string_, Lokasi gambar akan disimpan.
 
-### Return
+**Return**:
 
 - **Status** - _boolean_, Status unduh.
 
@@ -43,11 +43,11 @@ Fungsi untuk mengunduh gambar random bedasar pada _keyword_.
 
 Fungsi untuk download logo **Spotify** versi _light_.
 
-### Parameter
+**Parameter**
 
 - **path** - _string_, Lokasi logo spotify disimpan.
 
-### Return
+**Return**
 
 - **Status** - _boolean_, Status unduh.
 
@@ -55,10 +55,10 @@ Fungsi untuk download logo **Spotify** versi _light_.
 
 Fungsi untuk download logo **Spotify** versi _dark_.
 
-### Parameter
+**Parameter**
 
 - **path** - _string_, Lokasi logo spotify disimpan.
 
-### Return
+**Return**
 
 - **Status** - _boolean_, Status unduh.
