@@ -21,25 +21,25 @@ Class untuk membuat video instagram berukuran `400px` x `400px`
 
 Menggunakan gambar latar belakang dari file dalam komputer.
 
-**paramter**:
-
-- **path** - _string_, lokasi file gambar disimpan
+> **paramter**:
+>
+> - **path** - _string_, lokasi file gambar disimpan
 
 #### setTitle(text)
 
 Mengatur judul dari podcast.
 
-**Paremeter**:
-
-- **text** - _string_, judul podcast.
+> **Paremeter**:
+>
+> - **text** - _string_, judul podcast.
 
 #### setLogo(path)
 
 Menggunakan gambar logo dari file dalam komputer.
 
-**Paramter**:
-
-- **path** - _string_, lokasi gambar disimpan.
+> **Paramter**:
+>
+> - **path** - _string_, lokasi gambar disimpan.
 
 #### showSpotify()
 
@@ -53,26 +53,26 @@ Menggunakan logo ngupuk sebagai logo dalam video.
 
 Menggunakan gambar latar belakang secara random.
 
-**Parameter**:
-
-- **keyword** - _string_, kata kunci dari gambar latar belakang.
+> **Parameter**:
+>
+> - **keyword** - _string_, kata kunci dari gambar latar belakang.
 
 #### show()
 
 Menampilkan gambar video pada _frame_ pertama.
 
-**Return**:
-
-- **img** - _PIL.Image_, gambar pada frame pertama.
+> **Return**:
+>
+> - **img** - _PIL.Image_, gambar pada frame pertama.
 
 #### makeVideo(audioPath, resultPath)
 
 Melakukan render video dengan audio dari komputer.
 
-**Parameter**:
-
-- **audioPath** - _string_, lokasi file audio.
-- **resultPath** - _string_, lokasi file video akan disimpan.
+> **Parameter**:
+>
+> - **audioPath** - _string_, lokasi file audio.
+> - **resultPath** - _string_, lokasi file video akan disimpan.
 
 ## Youtube
 

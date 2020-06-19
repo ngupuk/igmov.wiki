@@ -55,3 +55,7 @@ Melakukan analisis fft dan interpolasi menjadi skala logaritmik.
 - **sound** - _1D array_, data cuplikan suara.
 - **n** - _int_, cacah hasil interpolasi pada skala log.
 - **res** - _int_, resolusi fft sebelum interpolasi.
+
+**Return**:
+
+- **spectrumData** - _1D array_, data spektrum hasil analisis.
