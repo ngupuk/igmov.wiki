@@ -15,6 +15,12 @@ Install Igmov menggunakan `pip`
 pip install igmov
 ```
 
+Upgrade Igmov versi terbaru untuk mendapatkan lebih banyak template.
+
+```shell
+pip install --upgrade igmov
+```
+
 # Referensi Modul
 
 - [igmov.dl](igmov.dl)
